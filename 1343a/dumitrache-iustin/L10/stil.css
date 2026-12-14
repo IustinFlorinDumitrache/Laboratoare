@@ -1,0 +1,44 @@
+body{
+    background-color: lightblue;
+    font-family: Arial,sans-serif;
+    font-size: 12;
+    color: darkblue;
+}
+
+h1{
+    color:blue;
+}
+
+table{
+    border-collapse: collapse;
+    background-color: white;
+}
+
+th,td{
+    border: 1px solid gray;
+    padding: 8px 14px;
+    text-align: left;
+}
+
+th, td {
+    border: 1px solid lightgray;
+    padding: 8px 14px;
+    text-align: left;
+}
+
+th{
+    background-color: indigo;
+    color: white;
+}
+
+tr{
+    background-color: white;
+}
+
+tr:nth-child(even){
+    background-color: lightgreen;
+}
+
+button:hover{
+    background-color: red;
+}
